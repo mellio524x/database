@@ -158,7 +158,7 @@ def main():
         ("Root Endpoint", tester.test_root_endpoint),
         ("MongoDB Connection", tester.test_mongodb_connection),
         ("Get All Contacts", tester.test_get_all_contacts),
-        ("Get Individual Contacts", tester.test_individual_contacts),
+        ("Get Individual Contacts", tester.test_get_individual_contacts),
         ("Invalid Contact ID Error Handling", tester.test_invalid_contact_id),
     ]
     
